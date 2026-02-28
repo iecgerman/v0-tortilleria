@@ -5,34 +5,49 @@ import { MessageCircle, ArrowDown } from "lucide-react"
 export function Hero() {
   return (
     <section className="relative overflow-hidden">
-      {/* Mobile Hero - compact */}
-      <div className="flex flex-col items-center px-6 py-12 text-center md:hidden bg-primary/5">
-        <span className="mb-3 inline-block rounded-full bg-accent/15 px-3 py-1 text-xs font-semibold tracking-wide text-accent uppercase">
-          Desde 1985
-        </span>
-        <h1 className="text-balance text-3xl font-bold tracking-tight text-foreground">
-          Tortillas frescas, hechas con tradición
-        </h1>
-        <p className="mt-3 max-w-sm text-pretty text-sm text-muted-foreground leading-relaxed">
-          Sabor artesanal en cada tortilla. Hechas a mano con los mejores ingredientes, directo a tu mesa.
-        </p>
-        <div className="mt-6 flex flex-col gap-3 w-full max-w-xs">
-          <Button asChild size="lg" className="gap-2 bg-primary text-primary-foreground hover:bg-primary/90 w-full">
-            <a
-              href="https://wa.me/528112345678?text=Hola%2C%20quiero%20hacer%20un%20pedido"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              <MessageCircle className="h-5 w-5" />
-              Hacer Pedido
-            </a>
-          </Button>
-          <Button asChild variant="outline" size="lg" className="gap-2 w-full border-border text-foreground hover:bg-secondary">
-            <a href="#menu">
-              <ArrowDown className="h-4 w-4" />
-              Ver Menú
-            </a>
-          </Button>
+      {/* Mobile & Tablet Hero */}
+      <div className="flex flex-col md:hidden">
+        {/* Hero image for mobile */}
+        <div className="relative h-56 sm:h-72 w-full">
+          <Image
+            src="/images/hero-tortillas.jpg"
+            alt="Tortillas frescas hechas a mano"
+            fill
+            className="object-cover"
+            priority
+            sizes="100vw"
+          />
+          <div className="absolute inset-0 bg-gradient-to-t from-background/80 via-background/20 to-transparent" />
+        </div>
+        {/* Text content for mobile */}
+        <div className="flex flex-col items-center px-6 py-8 text-center -mt-12 relative z-10">
+          <span className="mb-3 inline-block rounded-full bg-accent/15 px-3 py-1 text-xs font-semibold tracking-wide text-accent uppercase">
+            Desde 1985
+          </span>
+          <h1 className="text-balance text-3xl font-bold tracking-tight text-foreground">
+            Tortillas frescas, hechas con tradición
+          </h1>
+          <p className="mt-3 max-w-sm text-pretty text-sm text-muted-foreground leading-relaxed">
+            Sabor artesanal en cada tortilla. Hechas a mano con los mejores ingredientes, directo a tu mesa.
+          </p>
+          <div className="mt-6 flex flex-col gap-3 w-full max-w-xs">
+            <Button asChild size="lg" className="gap-2 bg-primary text-primary-foreground hover:bg-primary/90 w-full">
+              <a
+                href="https://wa.me/528112345678?text=Hola%2C%20quiero%20hacer%20un%20pedido"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <MessageCircle className="h-5 w-5" />
+                Hacer Pedido
+              </a>
+            </Button>
+            <Button asChild variant="outline" size="lg" className="gap-2 w-full border-border text-foreground hover:bg-secondary">
+              <a href="#menu">
+                <ArrowDown className="h-4 w-4" />
+                Ver Menú
+              </a>
+            </Button>
+          </div>
         </div>
       </div>
 
