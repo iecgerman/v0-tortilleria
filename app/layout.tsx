@@ -1,6 +1,5 @@
 import type { Metadata, Viewport } from 'next'
 import { DM_Sans } from 'next/font/google'
-import { Analytics } from '@vercel/analytics/next'
 import './globals.css'
 
 const _dmSans = DM_Sans({ subsets: ["latin"] });
@@ -41,7 +40,6 @@ export default function RootLayout({
     <html lang="es">
       <body className="font-sans antialiased">
         {children}
-        <Analytics />
       </body>
     </html>
   )
