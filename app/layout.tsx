@@ -5,7 +5,7 @@ import './globals.css'
 const _dmSans = DM_Sans({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: 'La Tradición Digital | Tortillería Artesanal',
+  title: 'La Trigueñita Digital | Tortillería Artesanal',
   description: 'Tortillas frescas hechas a mano con la mejor calidad. Tortilla blanca, de harina y masa preparada. Haz tu pedido por WhatsApp.',
   generator: 'v0.app',
   icons: {

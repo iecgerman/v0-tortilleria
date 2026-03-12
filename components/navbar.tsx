@@ -16,7 +16,7 @@ export function Navbar() {
             <span className="text-sm font-bold text-primary-foreground">LT</span>
           </div>
           <span className="text-lg font-bold tracking-tight text-foreground">
-            La Tradición
+            La Trigueñita
           </span>
         </a>
 
