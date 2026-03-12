@@ -8,7 +8,7 @@ export function Footer() {
           <div className="flex h-8 w-8 items-center justify-center rounded-full bg-primary">
             <span className="text-xs font-bold text-primary-foreground">LT</span>
           </div>
-          <span className="text-base font-bold text-foreground">La Tradición Digital</span>
+          <span className="text-base font-bold text-foreground">La Trigueñita Digital</span>
         </div>
         <p className="max-w-sm text-sm text-muted-foreground leading-relaxed">
           Tortillería artesanal en Monterrey. Tradición y calidad en cada tortilla desde 1985.
@@ -39,7 +39,7 @@ export function Footer() {
           </a>
         </div>
         <p className="text-xs text-muted-foreground">
-          {'© 2026 La Tradición Digital. Todos los derechos reservados.'}
+          {'© 2026 La Trigueñita Digital. Todos los derechos reservados.'}
         </p>
       </div>
     </footer>
