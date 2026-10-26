@@ -69,7 +69,7 @@ export function Location() {
 
                 <div className="mt-4 flex items-center gap-2 text-sm text-muted-foreground">
                   <Phone className="h-4 w-4" />
-                  <span>(81) 1234-5678</span>
+                  <span>+52 81 2576 3896</span>
                 </div>
               </div>
 
@@ -85,7 +85,7 @@ export function Location() {
                   </a>
                 </Button>
                 <Button asChild variant="outline" className="gap-2 border-border text-foreground hover:bg-secondary flex-1">
-                  <a href="tel:+528112345678">
+                  <a href="tel:+528125763896">
                     <Phone className="h-4 w-4" />
                     Llamar
                   </a>

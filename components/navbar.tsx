@@ -36,7 +36,7 @@ export function Navbar() {
           </a>
           <Button asChild className="gap-2 bg-accent text-accent-foreground hover:bg-accent/90">
             <a
-              href="https://wa.me/528112345678?text=Hola%2C%20quiero%20hacer%20un%20pedido"
+              href="https://wa.me/528125763896?text=Hola%2C%20quiero%20hacer%20un%20pedido"
               target="_blank"
               rel="noopener noreferrer"
             >
@@ -76,7 +76,7 @@ export function Navbar() {
             </a>
             <Button asChild className="gap-2 bg-accent text-accent-foreground hover:bg-accent/90">
               <a
-                href="https://wa.me/528112345678?text=Hola%2C%20quiero%20hacer%20un%20pedido"
+                href="https://wa.me/528125763896?text=Hola%2C%20quiero%20hacer%20un%20pedido"
                 target="_blank"
                 rel="noopener noreferrer"
               >

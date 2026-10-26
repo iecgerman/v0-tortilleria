@@ -15,7 +15,7 @@ export function Footer() {
         </p>
         <div className="flex items-center gap-4">
           <a
-            href="https://wa.me/528112345678?text=Hola%2C%20quiero%20hacer%20un%20pedido"
+            href="https://wa.me/528125763896?text=Hola%2C%20quiero%20hacer%20un%20pedido"
             target="_blank"
             rel="noopener noreferrer"
             className="flex items-center gap-1.5 text-sm font-medium text-accent transition-colors hover:text-accent/80"
