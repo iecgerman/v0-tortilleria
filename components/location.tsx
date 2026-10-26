@@ -3,9 +3,8 @@ import { Card, CardContent } from "@/components/ui/card"
 import { MapPin, Clock, Phone } from "lucide-react"
 
 const schedule = [
-  { day: "Lunes a Viernes", hours: "6:00 AM - 8:00 PM" },
-  { day: "Sábado", hours: "6:00 AM - 6:00 PM" },
-  { day: "Domingo", hours: "7:00 AM - 2:00 PM" },
+  { day: "Lunes a Sábado", hours: "6:00 AM - 2:00 PM" },
+  { day: "Domingo", hours: "Cerrado" },
 ]
 
 export function Location() {
