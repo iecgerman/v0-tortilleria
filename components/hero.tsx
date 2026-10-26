@@ -10,8 +10,8 @@ export function Hero() {
         {/* Hero image for mobile */}
         <div className="relative h-56 sm:h-72 w-full">
           <Image
-            src="/images/hero-tortillas.jpg"
-            alt="Tortillas frescas hechas a mano"
+            src="/images/hero-tortilla-inflada.jpg"
+            alt="Tortilla de harina inflada recién hecha en el comal"
             fill
             className="object-cover"
             priority
@@ -86,8 +86,8 @@ export function Hero() {
         {/* Right column - Image */}
         <div className="relative">
           <Image
-            src="/images/hero-tortillas.jpg"
-            alt="Tortillas frescas hechas a mano"
+            src="/images/hero-tortilla-inflada.jpg"
+            alt="Tortilla de harina inflada recién hecha en el comal"
             fill
             className="object-cover"
             priority
