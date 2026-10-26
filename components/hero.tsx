@@ -10,8 +10,8 @@ export function Hero() {
         {/* Hero image for mobile */}
         <div className="relative h-56 sm:h-72 w-full">
           <Image
-            src="/images/hero-tortillas.jpg"
-            alt="Tortillas frescas hechas a mano"
+            src="/images/hero-tortilla-inflada.jpg"
+            alt="Tortilla de harina inflada recién hecha en el comal"
             fill
             className="object-cover"
             priority
@@ -33,7 +33,7 @@ export function Hero() {
           <div className="mt-6 flex flex-col gap-3 w-full max-w-xs">
             <Button asChild size="lg" className="gap-2 bg-primary text-primary-foreground hover:bg-primary/90 w-full">
               <a
-                href="https://wa.me/528112345678?text=Hola%2C%20quiero%20hacer%20un%20pedido"
+                href="https://wa.me/528125763896?text=Hola%2C%20quiero%20hacer%20un%20pedido"
                 target="_blank"
                 rel="noopener noreferrer"
               >
@@ -67,7 +67,7 @@ export function Hero() {
           <div className="mt-8 flex gap-4">
             <Button asChild size="lg" className="gap-2 bg-primary text-primary-foreground hover:bg-primary/90 px-8">
               <a
-                href="https://wa.me/528112345678?text=Hola%2C%20quiero%20hacer%20un%20pedido"
+                href="https://wa.me/528125763896?text=Hola%2C%20quiero%20hacer%20un%20pedido"
                 target="_blank"
                 rel="noopener noreferrer"
               >
@@ -86,8 +86,8 @@ export function Hero() {
         {/* Right column - Image */}
         <div className="relative">
           <Image
-            src="/images/hero-tortillas.jpg"
-            alt="Tortillas frescas hechas a mano"
+            src="/images/hero-tortilla-inflada.jpg"
+            alt="Tortilla de harina inflada recién hecha en el comal"
             fill
             className="object-cover"
             priority

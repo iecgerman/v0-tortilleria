@@ -12,11 +12,15 @@ export function Navbar() {
       <div className="mx-auto max-w-6xl flex items-center justify-between px-4 py-3 md:px-8 md:py-4">
         {/* Logo */}
         <a href="#" className="flex items-center gap-2">
-          <div className="flex h-9 w-9 items-center justify-center rounded-full bg-primary">
-            <span className="text-sm font-bold text-primary-foreground">LT</span>
-          </div>
-          <span className="text-lg font-bold tracking-tight text-foreground">
-            La Trigueñita
+          <img
+            src="/images/logo-la-triguenita.jpg"
+            alt=""
+            width={44}
+            height={44}
+            className="h-11 w-11 rounded-full object-cover"
+          />
+          <span className="text-base font-bold leading-tight tracking-tight text-foreground md:text-lg">
+            Tortillas de Harina La Trigueñita
           </span>
         </a>
 
@@ -36,7 +40,7 @@ export function Navbar() {
           </a>
           <Button asChild className="gap-2 bg-accent text-accent-foreground hover:bg-accent/90">
             <a
-              href="https://wa.me/528112345678?text=Hola%2C%20quiero%20hacer%20un%20pedido"
+              href="https://wa.me/528125763896?text=Hola%2C%20quiero%20hacer%20un%20pedido"
               target="_blank"
               rel="noopener noreferrer"
             >
@@ -76,7 +80,7 @@ export function Navbar() {
             </a>
             <Button asChild className="gap-2 bg-accent text-accent-foreground hover:bg-accent/90">
               <a
-                href="https://wa.me/528112345678?text=Hola%2C%20quiero%20hacer%20un%20pedido"
+                href="https://wa.me/528125763896?text=Hola%2C%20quiero%20hacer%20un%20pedido"
                 target="_blank"
                 rel="noopener noreferrer"
               >

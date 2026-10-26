@@ -3,9 +3,8 @@ import { Card, CardContent } from "@/components/ui/card"
 import { MapPin, Clock, Phone } from "lucide-react"
 
 const schedule = [
-  { day: "Lunes a Viernes", hours: "6:00 AM - 8:00 PM" },
-  { day: "Sábado", hours: "6:00 AM - 6:00 PM" },
-  { day: "Domingo", hours: "7:00 AM - 2:00 PM" },
+  { day: "Lunes a Sábado", hours: "6:00 AM - 2:00 PM" },
+  { day: "Domingo", hours: "Cerrado" },
 ]
 
 export function Location() {
@@ -18,7 +17,7 @@ export function Location() {
             Encuéntranos
           </span>
           <h2 className="text-balance text-2xl font-bold tracking-tight text-foreground md:text-3xl lg:text-4xl">
-            Visítanos en Monterrey
+            Visítanos en Guadalupe
           </h2>
           <p className="mx-auto mt-3 max-w-md text-pretty text-muted-foreground leading-relaxed">
             Estamos en el corazón de la colonia, listos para atenderte con el mejor servicio.
@@ -63,21 +62,21 @@ export function Location() {
                 </div>
 
                 <p className="mb-2 text-sm text-muted-foreground leading-relaxed">
-                  Av. Constitución 1500, Col. Centro,
+                  808 C. Monclova
                   <br />
-                  Monterrey, Nuevo León, C.P. 64000
+                  Guadalupe, Nuevo León
                 </p>
 
                 <div className="mt-4 flex items-center gap-2 text-sm text-muted-foreground">
                   <Phone className="h-4 w-4" />
-                  <span>(81) 1234-5678</span>
+                  <span>+52 81 2576 3896</span>
                 </div>
               </div>
 
               <div className="mt-6 flex flex-col gap-3 sm:flex-row">
                 <Button asChild className="gap-2 bg-primary text-primary-foreground hover:bg-primary/90 flex-1">
                   <a
-                    href="https://www.google.com/maps/search/?api=1&query=Av+Constitucion+1500+Monterrey+NL"
+                    href="https://www.google.com/maps/search/?api=1&query=808+C.+Monclova+Guadalupe+Nuevo+Leon"
                     target="_blank"
                     rel="noopener noreferrer"
                   >
@@ -86,7 +85,7 @@ export function Location() {
                   </a>
                 </Button>
                 <Button asChild variant="outline" className="gap-2 border-border text-foreground hover:bg-secondary flex-1">
-                  <a href="tel:+528112345678">
+                  <a href="tel:+528125763896">
                     <Phone className="h-4 w-4" />
                     Llamar
                   </a>

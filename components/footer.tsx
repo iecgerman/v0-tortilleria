@@ -5,17 +5,21 @@ export function Footer() {
     <footer className="border-t border-border bg-card px-4 py-8 md:px-8">
       <div className="mx-auto flex max-w-6xl flex-col items-center gap-4 text-center">
         <div className="flex items-center gap-2">
-          <div className="flex h-8 w-8 items-center justify-center rounded-full bg-primary">
-            <span className="text-xs font-bold text-primary-foreground">LT</span>
-          </div>
-          <span className="text-base font-bold text-foreground">La Trigueñita Digital</span>
+          <img
+            src="/images/logo-la-triguenita.jpg"
+            alt=""
+            width={40}
+            height={40}
+            className="h-10 w-10 rounded-full object-cover"
+          />
+          <span className="text-base font-bold text-foreground">Tortillas de Harina La Trigueñita</span>
         </div>
         <p className="max-w-sm text-sm text-muted-foreground leading-relaxed">
           Tortillería artesanal en Monterrey. Tradición y calidad en cada tortilla desde 1985.
         </p>
         <div className="flex items-center gap-4">
           <a
-            href="https://wa.me/528112345678?text=Hola%2C%20quiero%20hacer%20un%20pedido"
+            href="https://wa.me/528125763896?text=Hola%2C%20quiero%20hacer%20un%20pedido"
             target="_blank"
             rel="noopener noreferrer"
             className="flex items-center gap-1.5 text-sm font-medium text-accent transition-colors hover:text-accent/80"
@@ -39,7 +43,7 @@ export function Footer() {
           </a>
         </div>
         <p className="text-xs text-muted-foreground">
-          {'© 2026 La Trigueñita Digital. Todos los derechos reservados.'}
+          {'© 2026 Tortillas de Harina La Trigueñita. Todos los derechos reservados.'}
         </p>
       </div>
     </footer>
